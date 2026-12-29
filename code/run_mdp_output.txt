@@ -1,0 +1,114 @@
+Cycle I 600 steps
+  DP                                   eq   242.5  + 0.00%  MSPV  4.26  SOC_f 0.658 [0.63, 0.79] eta50 25.0 viol - unseen 0
+  Rule-based                           eq   255.4  + 5.33%  MSPV  2.34  SOC_f 0.709 [0.61, 0.74] eta50 25.0 viol - unseen 0
+  Load-following                       eq   253.8  + 4.65%  MSPV 11.25  SOC_f 0.601 [0.56, 0.66] eta50 22.0 viol - unseen 0
+  Thermostat                           eq   246.6  + 1.69%  MSPV  2.90  SOC_f 0.703 [0.49, 0.76] eta50 5.2 viol - unseen 0
+  MDP main                             eq   258.8  + 6.72%  MSPV  8.99  SOC_f 0.650 [0.57, 0.69] eta50 23.3 viol 0 unseen 10.2
+  MDP speed added to state             eq   258.8  + 6.73%  MSPV  9.02  SOC_f 0.650 [0.57, 0.69] eta50 22.7 viol 0 unseen 63.8
+  MDP gamma 0.95                       eq   248.9  + 2.64%  MSPV  6.61  SOC_f 0.637 [0.57, 0.68] eta50 15.8 viol 0 unseen 10.2
+  MDP gamma 0.98                       eq   256.9  + 5.92%  MSPV  8.77  SOC_f 0.647 [0.57, 0.69] eta50 22.5 viol 0 unseen 10.2
+  MDP gamma 0.995                      eq   259.4  + 6.94%  MSPV  9.12  SOC_f 0.651 [0.57, 0.69] eta50 24.0 viol 0 unseen 10.2
+  MDP gamma 0.999                      eq   258.0  + 6.39%  MSPV  9.13  SOC_f 0.660 [0.58, 0.70] eta50 24.2 viol 0 unseen 10.2
+  MDP gamma 0.9995                     eq   256.5  + 5.77%  MSPV  9.09  SOC_f 0.670 [0.61, 0.70] eta50 25.7 viol 0 unseen 10.2
+  MDP lambda 3                         eq   249.5  + 2.89%  MSPV  7.51  SOC_f 0.638 [0.57, 0.68] eta50 16.5 viol 0 unseen 10.2
+  MDP lambda 1                         eq   247.6  + 2.09%  MSPV  7.90  SOC_f 0.349 [0.30, 0.65] eta50 19.7 viol 4 unseen 10.2
+  MDP lambda 0.3                       eq   249.8  + 3.00%  MSPV  7.67  SOC_f 0.349 [0.30, 0.65] eta50 17.7 viol 7 unseen 10.2
+  MDP own statistics                   eq   250.4  + 3.24%  MSPV  8.08  SOC_f 0.707 [0.63, 0.73] eta50 31.8 viol 0 unseen 0.0
+  MDP own statistics, gamma 0.9995     eq   247.9  + 2.23%  MSPV  6.40  SOC_f 0.831 [0.65, 0.85] eta50 28.5 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq   258.6  + 6.62%  MSPV  9.15  SOC_f 0.650 [0.57, 0.69] eta50 24.3 viol 0 unseen 12.7
+  MDP demand bins 8 kW                 eq   257.7  + 6.27%  MSPV  8.80  SOC_f 0.651 [0.57, 0.69] eta50 21.8 viol 0 unseen 8.0
+  MDP SOC grid 121                     eq   259.3  + 6.90%  MSPV  9.02  SOC_f 0.650 [0.57, 0.69] eta50 22.0 viol 0 unseen 10.2
+Cycle II 4342 steps
+  DP                                   eq   666.0  + 0.00%  MSPV  1.45  SOC_f 0.650 [0.65, 0.90] eta50 81.3 viol - unseen 0
+  Rule-based                           eq   697.2  + 4.69%  MSPV  0.69  SOC_f 0.720 [0.61, 0.73] eta50 61.4 viol - unseen 0
+  Load-following                       eq   738.7  +10.93%  MSPV  5.55  SOC_f 0.900 [0.65, 0.90] eta50 35.4 viol - unseen 0
+  Thermostat {'error': 'baseline cannot meet the demand within the battery limits'} viol - unseen 0
+  MDP main                             eq   716.1  + 7.53%  MSPV  4.81  SOC_f 0.658 [0.62, 0.68] eta50 27.9 viol 0 unseen 1.3
+  MDP speed added to state             eq   715.3  + 7.41%  MSPV  4.89  SOC_f 0.657 [0.62, 0.68] eta50 29.4 viol 0 unseen 9.3
+  MDP gamma 0.95                       eq   699.7  + 5.07%  MSPV  4.17  SOC_f 0.653 [0.60, 0.67] eta50 30.7 viol 0 unseen 1.3
+  MDP gamma 0.98                       eq   714.5  + 7.29%  MSPV  4.73  SOC_f 0.653 [0.62, 0.68] eta50 28.0 viol 0 unseen 1.3
+  MDP gamma 0.995                      eq   713.7  + 7.17%  MSPV  4.76  SOC_f 0.660 [0.63, 0.68] eta50 29.5 viol 0 unseen 1.3
+  MDP gamma 0.999                      eq   702.6  + 5.50%  MSPV  4.27  SOC_f 0.676 [0.63, 0.69] eta50 37.0 viol 0 unseen 1.3
+  MDP gamma 0.9995                     eq   694.1  + 4.22%  MSPV  3.72  SOC_f 0.688 [0.64, 0.70] eta50 45.2 viol 0 unseen 1.3
+  MDP lambda 3                         eq   700.6  + 5.21%  MSPV  4.26  SOC_f 0.653 [0.61, 0.67] eta50 29.7 viol 0 unseen 1.3
+  MDP lambda 1                         eq   704.6  + 5.80%  MSPV  4.10  SOC_f 0.362 [0.32, 0.65] eta50 33.4 viol 0 unseen 1.3
+  MDP lambda 0.3                       eq   710.0  + 6.61%  MSPV  4.37  SOC_f 0.353 [0.31, 0.65] eta50 29.6 viol 0 unseen 1.3
+  MDP own statistics                   eq   704.1  + 5.73%  MSPV  4.35  SOC_f 0.665 [0.63, 0.68] eta50 32.1 viol 0 unseen 0.0
+  MDP own statistics, gamma 0.9995     eq   676.6  + 1.60%  MSPV  2.44  SOC_f 0.749 [0.65, 0.76] eta50 62.8 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq   717.1  + 7.68%  MSPV  4.86  SOC_f 0.658 [0.62, 0.68] eta50 28.1 viol 0 unseen 1.4
+  MDP demand bins 8 kW                 eq   713.4  + 7.12%  MSPV  4.68  SOC_f 0.658 [0.62, 0.68] eta50 30.2 viol 0 unseen 0.7
+  MDP SOC grid 121                     eq   718.2  + 7.84%  MSPV  4.87  SOC_f 0.654 [0.62, 0.68] eta50 27.0 viol 0 unseen 1.3
+ARTEMIS Urban 967 steps
+  DP                                   eq    51.3  + 0.00%  MSPV  1.66  SOC_f 0.650 [0.65, 0.70] eta50 34.1 viol - unseen 0
+  Rule-based                           eq    52.5  + 2.30%  MSPV  0.23  SOC_f 0.689 [0.64, 0.72] eta50 52.8 viol - unseen 0
+  Load-following                       eq    55.0  + 7.20%  MSPV  3.99  SOC_f 0.752 [0.65, 0.75] eta50 28.6 viol - unseen 0
+  Thermostat                           eq    57.9  +12.87%  MSPV  0.60  SOC_f 0.671 [0.64, 0.76] eta50 2.8 viol - unseen 0
+  MDP main                             eq    52.7  + 2.65%  MSPV  3.32  SOC_f 0.655 [0.65, 0.67] eta50 20.7 viol 0 unseen 0.0
+  MDP speed added to state             eq    52.3  + 1.93%  MSPV  3.71  SOC_f 0.654 [0.65, 0.66] eta50 23.3 viol 0 unseen 0.0
+  MDP gamma 0.95                       eq    52.4  + 2.14%  MSPV  2.96  SOC_f 0.653 [0.64, 0.66] eta50 23.9 viol 0 unseen 0.0
+  MDP gamma 0.98                       eq    53.0  + 3.30%  MSPV  3.16  SOC_f 0.653 [0.64, 0.67] eta50 20.6 viol 0 unseen 0.0
+  MDP gamma 0.995                      eq    52.5  + 2.22%  MSPV  3.20  SOC_f 0.659 [0.65, 0.67] eta50 22.6 viol 0 unseen 0.0
+  MDP gamma 0.999                      eq    51.8  + 0.95%  MSPV  2.88  SOC_f 0.673 [0.65, 0.68] eta50 28.1 viol 0 unseen 0.0
+  MDP gamma 0.9995                     eq    51.6  + 0.47%  MSPV  2.73  SOC_f 0.687 [0.65, 0.69] eta50 31.4 viol 0 unseen 0.0
+  MDP lambda 3                         eq    52.4  + 2.10%  MSPV  2.93  SOC_f 0.653 [0.64, 0.66] eta50 22.6 viol 0 unseen 0.0
+  MDP lambda 1                         eq    55.9  + 9.02%  MSPV  1.33  SOC_f 0.363 [0.35, 0.65] eta50 10.0 viol 0 unseen 0.0
+  MDP lambda 0.3                       eq    56.3  + 9.72%  MSPV  1.34  SOC_f 0.351 [0.35, 0.65] eta50 8.5 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq    52.8  + 2.85%  MSPV  3.34  SOC_f 0.655 [0.65, 0.67] eta50 21.5 viol 0 unseen 0.0
+  MDP demand bins 8 kW                 eq    52.6  + 2.54%  MSPV  3.14  SOC_f 0.660 [0.64, 0.66] eta50 23.4 viol 0 unseen 0.0
+  MDP SOC grid 121                     eq    52.9  + 3.12%  MSPV  3.22  SOC_f 0.655 [0.65, 0.67] eta50 20.2 viol 0 unseen 0.0
+FTP-75 1858 steps
+  DP                                   eq   188.0  + 0.00%  MSPV  1.22  SOC_f 0.656 [0.65, 0.82] eta50 65.3 viol - unseen 0
+  Rule-based                           eq   194.7  + 3.55%  MSPV  0.41  SOC_f 0.712 [0.64, 0.73] eta50 73.4 viol - unseen 0
+  Load-following                       eq   197.8  + 5.22%  MSPV  5.95  SOC_f 0.834 [0.65, 0.83] eta50 39.8 viol - unseen 0
+  Thermostat                           eq   210.1  +11.76%  MSPV  0.83  SOC_f 0.756 [0.62, 0.78] eta50 3.9 viol - unseen 0
+  MDP main                             eq   196.8  + 4.69%  MSPV  5.23  SOC_f 0.662 [0.64, 0.67] eta50 33.2 viol 0 unseen 0.0
+  MDP speed added to state             eq   196.5  + 4.54%  MSPV  5.07  SOC_f 0.661 [0.63, 0.68] eta50 36.2 viol 0 unseen 0.0
+  MDP gamma 0.95                       eq   194.8  + 3.65%  MSPV  4.44  SOC_f 0.661 [0.62, 0.67] eta50 37.2 viol 0 unseen 0.0
+  MDP gamma 0.98                       eq   197.0  + 4.82%  MSPV  5.07  SOC_f 0.661 [0.63, 0.67] eta50 34.2 viol 0 unseen 0.0
+  MDP gamma 0.995                      eq   195.8  + 4.16%  MSPV  4.87  SOC_f 0.666 [0.64, 0.67] eta50 35.7 viol 0 unseen 0.0
+  MDP gamma 0.999                      eq   193.4  + 2.86%  MSPV  4.09  SOC_f 0.677 [0.65, 0.68] eta50 42.0 viol 0 unseen 0.0
+  MDP gamma 0.9995                     eq   191.7  + 1.99%  MSPV  3.51  SOC_f 0.689 [0.65, 0.69] eta50 46.1 viol 0 unseen 0.0
+  MDP lambda 3                         eq   194.7  + 3.60%  MSPV  4.73  SOC_f 0.661 [0.63, 0.67] eta50 35.7 viol 0 unseen 0.0
+  MDP lambda 1                         eq   195.8  + 4.16%  MSPV  3.55  SOC_f 0.368 [0.34, 0.65] eta50 37.1 viol 0 unseen 0.0
+  MDP lambda 0.3                       eq   197.4  + 5.00%  MSPV  4.00  SOC_f 0.360 [0.33, 0.65] eta50 33.9 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq   197.2  + 4.90%  MSPV  5.32  SOC_f 0.661 [0.64, 0.67] eta50 33.6 viol 0 unseen 0.0
+  MDP demand bins 8 kW                 eq   196.2  + 4.37%  MSPV  5.09  SOC_f 0.662 [0.64, 0.67] eta50 35.5 viol 0 unseen 0.0
+  MDP SOC grid 121                     eq   197.2  + 4.90%  MSPV  5.22  SOC_f 0.662 [0.63, 0.67] eta50 32.8 viol 0 unseen 0.0
+CCBC 1277 steps
+  DP                                   eq    44.3  + 0.00%  MSPV  0.72  SOC_f 0.657 [0.65, 0.69] eta50 26.5 viol - unseen 0
+  Rule-based                           eq    45.4  + 2.55%  MSPV  0.15  SOC_f 0.698 [0.65, 0.72] eta50 41.9 viol - unseen 0
+  Load-following                       eq    48.1  + 8.66%  MSPV  0.93  SOC_f 0.717 [0.65, 0.72] eta50 29.1 viol - unseen 0
+  Thermostat                           eq    51.3  +15.78%  MSPV  0.53  SOC_f 0.745 [0.64, 0.76] eta50 2.5 viol - unseen 0
+  MDP main                             eq    45.5  + 2.71%  MSPV  1.31  SOC_f 0.663 [0.65, 0.66] eta50 17.5 viol 0 unseen 0.0
+  MDP speed added to state             eq    45.3  + 2.38%  MSPV  1.74  SOC_f 0.662 [0.65, 0.66] eta50 19.6 viol 0 unseen 0.0
+  MDP gamma 0.95                       eq    45.2  + 2.12%  MSPV  1.16  SOC_f 0.662 [0.65, 0.66] eta50 24.4 viol 0 unseen 0.0
+  MDP gamma 0.98                       eq    45.5  + 2.73%  MSPV  1.18  SOC_f 0.662 [0.65, 0.66] eta50 23.6 viol 0 unseen 0.0
+  MDP gamma 0.995                      eq    45.2  + 2.06%  MSPV  1.44  SOC_f 0.666 [0.65, 0.67] eta50 17.4 viol 0 unseen 0.0
+  MDP gamma 0.999                      eq    44.3  + 0.11%  MSPV  1.03  SOC_f 0.677 [0.65, 0.68] eta50 27.0 viol 0 unseen 0.0
+  MDP gamma 0.9995                     eq    44.2  +-0.18%  MSPV  0.92  SOC_f 0.694 [0.65, 0.70] eta50 28.5 viol 0 unseen 0.0
+  MDP lambda 3                         eq    45.3  + 2.17%  MSPV  1.24  SOC_f 0.662 [0.65, 0.66] eta50 23.7 viol 0 unseen 0.0
+  MDP lambda 1                         eq    48.7  + 9.86%  MSPV  0.26  SOC_f 0.366 [0.35, 0.65] eta50 4.1 viol 0 unseen 0.0
+  MDP lambda 0.3                       eq    48.8  +10.23%  MSPV  0.27  SOC_f 0.360 [0.34, 0.65] eta50 3.3 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq    45.3  + 2.27%  MSPV  1.37  SOC_f 0.662 [0.65, 0.66] eta50 22.2 viol 0 unseen 0.0
+  MDP demand bins 8 kW                 eq    44.9  + 1.25%  MSPV  1.67  SOC_f 0.663 [0.65, 0.66] eta50 23.9 viol 0 unseen 0.0
+  MDP SOC grid 121                     eq    45.4  + 2.56%  MSPV  1.42  SOC_f 0.663 [0.65, 0.66] eta50 17.1 viol 0 unseen 0.0
+HWFET 765 steps
+  DP                                   eq   183.1  + 0.00%  MSPV  0.77  SOC_f 0.668 [0.65, 0.77] eta50 92.3 viol - unseen 0
+  Rule-based                           eq   185.4  + 1.24%  MSPV  0.32  SOC_f 0.726 [0.64, 0.73] eta50 82.4 viol - unseen 0
+  Load-following                       eq   187.1  + 2.19%  MSPV  6.11  SOC_f 0.676 [0.63, 0.68] eta50 62.7 viol - unseen 0
+  Thermostat                           eq   196.6  + 7.38%  MSPV  1.27  SOC_f 0.780 [0.64, 0.78] eta50 5.9 viol - unseen 0
+  MDP main                             eq   187.7  + 2.51%  MSPV  5.80  SOC_f 0.675 [0.64, 0.68] eta50 58.6 viol 0 unseen 0.0
+  MDP speed added to state             eq   187.1  + 2.19%  MSPV  5.31  SOC_f 0.677 [0.64, 0.68] eta50 63.9 viol 0 unseen 0.0
+  MDP gamma 0.95                       eq   186.0  + 1.60%  MSPV  4.38  SOC_f 0.671 [0.63, 0.67] eta50 60.8 viol 0 unseen 0.0
+  MDP gamma 0.98                       eq   187.6  + 2.46%  MSPV  5.69  SOC_f 0.672 [0.64, 0.67] eta50 56.7 viol 0 unseen 0.0
+  MDP gamma 0.995                      eq   187.1  + 2.21%  MSPV  5.65  SOC_f 0.679 [0.64, 0.68] eta50 59.0 viol 0 unseen 0.0
+  MDP gamma 0.999                      eq   185.9  + 1.54%  MSPV  4.40  SOC_f 0.685 [0.65, 0.68] eta50 65.0 viol 0 unseen 0.0
+  MDP gamma 0.9995                     eq   185.2  + 1.18%  MSPV  3.57  SOC_f 0.690 [0.65, 0.69] eta50 70.1 viol 0 unseen 0.0
+  MDP lambda 3                         eq   186.2  + 1.70%  MSPV  4.51  SOC_f 0.672 [0.64, 0.67] eta50 57.8 viol 0 unseen 0.0
+  MDP lambda 1                         eq   189.4  + 3.43%  MSPV  3.72  SOC_f 0.373 [0.34, 0.65] eta50 48.6 viol 0 unseen 0.0
+  MDP lambda 0.3                       eq   190.1  + 3.82%  MSPV  4.39  SOC_f 0.369 [0.33, 0.65] eta50 45.5 viol 0 unseen 0.0
+  MDP demand bins 2 kW                 eq   187.6  + 2.49%  MSPV  5.66  SOC_f 0.675 [0.64, 0.68] eta50 59.3 viol 0 unseen 0.0
+  MDP demand bins 8 kW                 eq   187.4  + 2.35%  MSPV  5.63  SOC_f 0.674 [0.64, 0.67] eta50 58.3 viol 0 unseen 0.0
+  MDP SOC grid 121                     eq   187.7  + 2.52%  MSPV  5.79  SOC_f 0.674 [0.64, 0.67] eta50 58.4 viol 0 unseen 0.0
+{'main': {'Cycle II, kernel 5-tap': 7.144978901633303, 'Cycle II, kernel 7-tap': 6.7333030393532445}}
+{'main': (19, 539, True, 1.4), 'speed added to state': (137, 543, True, 20.7), 'gamma 0.95': (19, 122, True, 0.3), 'gamma 0.98': (19, 240, True, 0.7), 'gamma 0.995': (19, 1209, True, 3.1), 'gamma 0.999': (19, 7605, True, 19.5), 'gamma 0.9995': (19, 16567, True, 41.3), 'lambda 3': (19, 559, True, 1.5), 'lambda 1': (19, 666, True, 1.8), 'lambda 0.3': (19, 596, True, 1.5), 'own statistics': {'Cycle I': (33, 690, True, 4.4), 'Cycle II': (28, 593, True, 3.2)}, 'own statistics, gamma 0.9995': {'Cycle I': (33, 19467, True, 87.6), 'Cycle II': (28, 17525, True, 72.5)}, 'demand bins 2 kW': (36, 539, True, 3.2), 'demand bins 8 kW': (10, 542, True, 0.6), 'SOC grid 121': (19, 538, True, 3.5)} wall 88 s

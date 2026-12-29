@@ -1,0 +1,9 @@
+# DP code (run_all.py, verify_dp.py, toy_example.py)
+numpy
+matplotlib
+scipy
+pymupdf
+# only for rebuilding the report PDFs / the PPTX
+fonttools
+pillow
+python-pptx

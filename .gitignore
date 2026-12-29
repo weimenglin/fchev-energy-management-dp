@@ -1,0 +1,14 @@
+# 只上傳程式碼、資料集與結果；其他檔案留在本機
+/*
+!/.gitignore
+!/README.md
+!/code/
+!/data/
+!/figures/
+!/notes/
+/notes/*
+!/notes/dp_results.md
+!/notes/mdp_results.md
+!/notes/toy_example.md
+__pycache__/
+*.pyc

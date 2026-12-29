@@ -1,0 +1,196 @@
+{
+ "FTP-75 (Fig. 6)": {
+  "rmse_ms": 0.38088811065293726,
+  "shift_s": 16,
+  "distance_digitised_km": 17.8263072613302,
+  "distance_official_km": 17.769437663999998,
+  "demand": {
+   "none": {
+    "rmse_kw": 3.053626751913123,
+    "max_kw": 58.14869915007766,
+    "max_true_kw": 55.46684157695278,
+    "mean_kw": 5.833900449380693,
+    "mean_true_kw": 5.976368973861959,
+    "share_above_50kw_pct": 0.16155088852988692,
+    "share_above_50kw_true_pct": 0.2154011847065159
+   },
+   "3-tap": {
+    "rmse_kw": 2.5881680076418325,
+    "max_kw": 55.75942783721597,
+    "max_true_kw": 55.46684157695278,
+    "mean_kw": 5.763690233968897,
+    "mean_true_kw": 5.976368973861959,
+    "share_above_50kw_pct": 0.10770059235325795,
+    "share_above_50kw_true_pct": 0.2154011847065159
+   },
+   "5-tap": {
+    "rmse_kw": 2.5965063900625593,
+    "max_kw": 51.086556823297634,
+    "max_true_kw": 55.46684157695278,
+    "mean_kw": 5.703005328707204,
+    "mean_true_kw": 5.976368973861959,
+    "share_above_50kw_pct": 0.053850296176628974,
+    "share_above_50kw_true_pct": 0.2154011847065159
+   },
+   "7-tap": {
+    "rmse_kw": 2.846841101484878,
+    "max_kw": 47.28775607515236,
+    "max_true_kw": 55.46684157695278,
+    "mean_kw": 5.651098845748286,
+    "mean_true_kw": 5.976368973861959,
+    "share_above_50kw_pct": 0.0,
+    "share_above_50kw_true_pct": 0.2154011847065159
+   }
+  }
+ },
+ "HWFET (Fig. 6)": {
+  "rmse_ms": 0.19536499372943897,
+  "shift_s": 0,
+  "distance_digitised_km": 16.522081626995302,
+  "distance_official_km": 16.506549663999998,
+  "demand": {
+   "none": {
+    "rmse_kw": 3.304086083777403,
+    "max_kw": 41.32748825042431,
+    "max_true_kw": 44.44234222803671,
+    "mean_kw": 13.830025843910953,
+    "mean_true_kw": 13.910153378246022,
+    "share_above_50kw_pct": 0.0,
+    "share_above_50kw_true_pct": 0.0
+   },
+   "3-tap": {
+    "rmse_kw": 2.7562682288922034,
+    "max_kw": 38.8384087842353,
+    "max_true_kw": 44.44234222803671,
+    "mean_kw": 13.765157322411037,
+    "mean_true_kw": 13.910153378246022,
+    "share_above_50kw_pct": 0.0,
+    "share_above_50kw_true_pct": 0.0
+   },
+   "5-tap": {
+    "rmse_kw": 2.7216578968979075,
+    "max_kw": 36.88650194649213,
+    "max_true_kw": 44.44234222803671,
+    "mean_kw": 13.727343071689996,
+    "mean_true_kw": 13.910153378246022,
+    "share_above_50kw_pct": 0.0,
+    "share_above_50kw_true_pct": 0.0
+   },
+   "7-tap": {
+    "rmse_kw": 2.9784167962607833,
+    "max_kw": 35.72231495453728,
+    "max_true_kw": 44.44234222803671,
+    "mean_kw": 13.692359477958316,
+    "mean_true_kw": 13.910153378246022,
+    "share_above_50kw_pct": 0.0,
+    "share_above_50kw_true_pct": 0.0
+   }
+  }
+ },
+ "US06 (Fig. 8a)": {
+  "rmse_ms": 0.13424398663785983,
+  "shift_s": 0,
+  "distance_digitised_km": 12.89134956876457,
+  "distance_official_km": 12.887582048,
+  "demand": {
+   "none": {
+    "rmse_kw": 2.3090539496339475,
+    "max_kw": 125.68341995554513,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 21.314420876161506,
+    "mean_true_kw": 21.477437103895397,
+    "share_above_50kw_pct": 10.906040268456376,
+    "share_above_50kw_true_pct": 11.577181208053691
+   },
+   "3-tap": {
+    "rmse_kw": 4.238588557943379,
+    "max_kw": 109.10147585055186,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 21.11865372690423,
+    "mean_true_kw": 21.477437103895397,
+    "share_above_50kw_pct": 9.563758389261745,
+    "share_above_50kw_true_pct": 11.577181208053691
+   },
+   "5-tap": {
+    "rmse_kw": 6.199632181001299,
+    "max_kw": 93.55086125353596,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 20.948927381452915,
+    "mean_true_kw": 21.477437103895397,
+    "share_above_50kw_pct": 9.563758389261745,
+    "share_above_50kw_true_pct": 11.577181208053691
+   },
+   "7-tap": {
+    "rmse_kw": 7.657197498286527,
+    "max_kw": 89.86172930326408,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 20.758375687790352,
+    "mean_true_kw": 21.477437103895397,
+    "share_above_50kw_pct": 8.89261744966443,
+    "share_above_50kw_true_pct": 11.577181208053691
+   }
+  }
+ },
+ "Fig. 8b scale test (US06 + FTP-75 + HWFET redrawn)": {
+  "rmse_ms": 1.659774004513627,
+  "demand": {
+   "none": {
+    "rmse_kw": 11.355431327636873,
+    "max_kw": 229.81061195726065,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 10.56540241296963,
+    "mean_true_kw": 10.652804524622407,
+    "share_above_50kw_pct": 1.7895711200246838,
+    "share_above_50kw_true_pct": 2.252391237272447
+   },
+   "3-tap": {
+    "rmse_kw": 9.686951493281168,
+    "max_kw": 166.8761094520172,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 10.347511649913773,
+    "mean_true_kw": 10.652804524622407,
+    "share_above_50kw_pct": 1.6044430731255788,
+    "share_above_50kw_true_pct": 2.252391237272447
+   },
+   "5-tap": {
+    "rmse_kw": 8.461860764570616,
+    "max_kw": 104.37597596020302,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 10.11793669491591,
+    "mean_true_kw": 10.652804524622407,
+    "share_above_50kw_pct": 1.388460351743289,
+    "share_above_50kw_true_pct": 2.252391237272447
+   },
+   "7-tap": {
+    "rmse_kw": 7.888231429356298,
+    "max_kw": 74.63271631643194,
+    "max_true_kw": 122.86413699775673,
+    "mean_kw": 9.937895293556277,
+    "mean_true_kw": 10.652804524622407,
+    "share_above_50kw_pct": 1.203332304844184,
+    "share_above_50kw_true_pct": 2.252391237272447
+   }
+  }
+ },
+ "ARTEMIS Urban": {
+  "distance_digitised_km": 4.811992487104852,
+  "distance_published_km": 4.874,
+  "source": "DieselNet (993 s version)",
+  "seconds": 968,
+  "v_max_ms": 16.01038122065728
+ },
+ "CCBC": {
+  "distance_digitised_km": 5.839840594428793,
+  "distance_published_km": 5.897,
+  "source": "PMC8892655 (1314 s version)",
+  "seconds": 1278,
+  "v_max_ms": 16.668544600938965
+ },
+ "Cycle II": {
+  "distance_digitised_km": 58.079242803862805,
+  "distance_published_km": 57.0,
+  "source": "paper, Sec. 4.1",
+  "seconds": 4343,
+  "v_max_ms": 31.18881118881119
+ }
+}
